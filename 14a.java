@@ -1,0 +1,27 @@
+// Experiment 14(a): Linear Search in Java
+
+import java.util.Scanner;
+
+public class LinearSearch {
+    public static int linearSearch(int[] arr, int key) {
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] == key)
+                return i; // return index
+        }
+        return -1; // not found
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int[] data = {10, 20, 30, 40, 50, 60};
+        System.out.print("Enter element to search: ");
+        int key = sc.nextInt();
+
+        int result = linearSearch(data, key);
+        if (result != -1)
+            System.out.println("Element found at index: " + result);
+        else
+            System.out.println("Element not found.");
+    }
+}
